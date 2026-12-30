@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "name": "Life Battery Daily",
+      "items": [
+        {
+          "name": "Check device and clock first",
+          "action": "/bin/sh",
+          "params": "/mnt/us/life-battery/check.sh",
+          "exitmenu": true
+        },
+        {
+          "name": "Start daily display (00:01 Singapore)",
+          "action": "/bin/sh",
+          "params": "/mnt/us/extensions/life-battery-daily/launch.sh",
+          "exitmenu": true
+        }
+      ]
+    }
+  ]
+}
